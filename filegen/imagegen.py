@@ -7,14 +7,13 @@
 
 from __future__ import annotations
 
-import logging
 from dataclasses import dataclass
 from pathlib import Path
 
 from .fonts import find_bold_font, find_cjk_font, find_mono_font
 from .model import Block
 
-logger = logging.getLogger(__name__)
+from astrbot.api import logger  # 上架规则：logger 只能从 astrbot.api 导入
 
 MAX_HEIGHT = 12000  # 单张图片最大高度（约 39MB 位图），超过则分页，防止手机内存吃紧
 PAGE_W = 1080

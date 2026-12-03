@@ -5,7 +5,6 @@
 
 from __future__ import annotations
 
-import logging
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -21,7 +20,7 @@ from .textgen import (
     write_text,
 )
 
-logger = logging.getLogger(__name__)
+from astrbot.api import logger  # 上架规则：logger 只能从 astrbot.api 导入
 
 _HTML_EXTS = {"html", "htm", "xhtml"}
 _CSV_EXTS = {"csv"}

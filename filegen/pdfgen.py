@@ -7,14 +7,13 @@
 from __future__ import annotations
 
 import datetime
-import logging
 import threading
 from pathlib import Path
 
 from .fonts import find_mono_font, find_pdf_usable_font
 from .model import Block, Inline
 
-logger = logging.getLogger(__name__)
+from astrbot.api import logger  # 上架规则：logger 只能从 astrbot.api 导入
 
 # reportlab 的字体注册表是全局状态，并发注册需要串行化
 _REPORTLAB_LOCK = threading.Lock()

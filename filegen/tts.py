@@ -7,9 +7,8 @@
 from __future__ import annotations
 
 import asyncio
-import logging
 
-logger = logging.getLogger(__name__)
+from astrbot.api import logger  # 上架规则：logger 只能从 astrbot.api 导入
 
 # 常用中文音色（配置里填左边的名字即可）
 VOICES = {

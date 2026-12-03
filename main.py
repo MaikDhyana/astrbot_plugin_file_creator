@@ -46,7 +46,7 @@ from .filegen.caps import STRUCTURED
 
 
 PLUGIN_NAME = "astrbot_plugin_file_creator"
-PLUGIN_VERSION = "2.4.2"
+PLUGIN_VERSION = "2.4.3"
 
 # 判断用户这一句是不是在要文件（用于注入能力提示，提高工具触发率）
 _ASK_FILE_RE = re.compile(

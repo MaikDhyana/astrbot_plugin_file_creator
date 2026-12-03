@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import logging
 import math
 import os
 import subprocess
@@ -23,7 +22,7 @@ from .videoenv import (
     find_ffmpeg,
 )
 
-logger = logging.getLogger(__name__)
+from astrbot.api import logger  # 上架规则：logger 只能从 astrbot.api 导入
 
 THEMES = {
     "light": {

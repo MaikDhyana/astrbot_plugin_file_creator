@@ -15,12 +15,11 @@
 
 from __future__ import annotations
 
-import logging
 import os
 import threading
 from pathlib import Path
 
-logger = logging.getLogger(__name__)
+from astrbot.api import logger  # 上架规则：logger 只能从 astrbot.api 导入
 
 # (路径, ttc 子字体索引, 描述)
 CANDIDATES: list[tuple[str, int, str]] = [

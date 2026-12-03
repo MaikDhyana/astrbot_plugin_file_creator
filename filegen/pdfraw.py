@@ -12,7 +12,6 @@ CIDFontType2 + Identity-H 的方式嵌入 PDF，文本用字形编号（GID）�
 
 from __future__ import annotations
 
-import logging
 import struct
 from pathlib import Path
 
@@ -20,7 +19,7 @@ from .caps import STRUCTURED  # noqa: F401  (保持包内导入顺序)
 from .fonts import BUNDLED_FONT, find_cjk_font
 from .model import Block
 
-logger = logging.getLogger(__name__)
+from astrbot.api import logger  # 上架规则：logger 只能从 astrbot.api 导入
 
 PAGE_W = 595.28
 PAGE_H = 841.89
