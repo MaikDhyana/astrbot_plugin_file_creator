@@ -1,0 +1,17 @@
+本插件内置的 cjk-fallback.ttf 是「文泉驿微米黑 WenQuanYi Micro Hei」的子集，
+仅用于在系统缺少可用中文字体时保证 PDF / 图片中的中文正常显示。
+
+来源: https://sourceforge.net/projects/wqy/files/wqy-microhei/0.2.0-beta/
+字符范围: ASCII + GBK 全部汉字与符号 + CJK 扩展 A 区 + 常用中文标点（共 28495 字符），已子集化。
+
+版权:
+  Copyright 2008-2009, The WenQuanYi Project Board of Trustees
+  Copyright 2008-2009, Qianqian Fang
+  Copyright 2008-2009, mozbug
+  Based on Google Droid font family:
+  Copyright 2006-2008, Google Corporation
+  Copyright 2006-2008, Steve Matteson, Ascender Corp.
+
+许可: Apache License 2.0 或 GPL-3+ with Font exception
+      本插件按 Apache License 2.0 使用与再分发。
+      完整许可见 https://www.apache.org/licenses/LICENSE-2.0

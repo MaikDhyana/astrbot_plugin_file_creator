@@ -1,0 +1,43 @@
+name: astrbot_plugin_file_creator
+display_name: AI 文件生成器
+short_desc: 让 AI 直接生成 docx / xlsx / pptx / pdf / 图片 / 短视频并发送到聊天窗口
+desc: |
+  让 AI 把内容「做成文件」直接发到聊天里，不用你自己复制粘贴再去排版。
+
+  支持的格式：
+  - 文档：docx（标题分级/表格/代码块）、xlsx（多工作表、表头配色、列宽自适应）、
+    pptx（自动分页、封面页）、pdf（A4 排版、自动分页、页码）
+  - 图片：长图，支持 light / dark / vivid 三种主题
+  - 短视频：竖屏卡片 MP4，带 AI 配音（edge-tts）、粒子背景、zoom/fade/typewriter/slide 动效
+  - 压缩包：zip，可把多个生成结果打包下载
+  - 文本：150+ 种代码/配置/文本文档格式
+
+  工程特点：OOXML 手写零依赖、PDF 四级降级链、内置 GBK 全字集字体（约 2.8 万字符）
+  所以中文不会变成方块；视频无 ffmpeg 时自动降级为 GIF 并如实说明。
+  做不了的格式（音频、exe、旧版 .doc 等）会直接告诉你，不假装成功。
+version: 2.4.1
+author: DSHA
+# ↓↓↓ 发布前必填：换成你自己的 GitHub 仓库地址
+repo: https://github.com/YOUR_NAME/astrbot_plugin_file_creator
+category: utility
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - telegram
+  - webchat
+tags:
+  - 文件生成
+  - docx
+  - excel
+  - pdf
+  - 视频
+  - 办公
+contributors:
+  - name: DSHA
+links:
+  # ↓↓↓ 发布前必填：把 YOUR_NAME 换成你的 GitHub 用户名
+  issues: https://github.com/YOUR_NAME/astrbot_plugin_file_creator/issues
+  documentation: https://github.com/YOUR_NAME/astrbot_plugin_file_creator#readme
+  # ↓↓↓ 可选但强烈建议：填了会在插件详情页显示「赞助」按钮，是唯一直接收钱的口子
+  funding:
+    afdian: https://afdian.com/a/YOUR_AFDIAN_ID

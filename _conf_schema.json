@@ -1,0 +1,86 @@
+{
+  "enable_tool": {
+    "type": "bool",
+    "description": "启用 AI 文件工具",
+    "hint": "打开后，你对 AI 说「发我一份 Word / 表格 / 图片」时，它会自动生成文件并发到聊天窗口。",
+    "default": true
+  },
+  "enable_command": {
+    "type": "bool",
+    "description": "启用发文件命令",
+    "hint": "用法：/发文件 报告.docx 正文内容。作为 AI 没走工具时的兜底手段；/文件格式 可查看支持的格式。",
+    "default": true
+  },
+  "enable_prompt_hint": {
+    "type": "bool",
+    "description": "自动提示 AI 用工具",
+    "hint": "检测到你这句话是在要文件时，额外给 AI 补一句能力说明，能明显提高文件生成成功率。",
+    "default": true
+  },
+  "max_size_mb": {
+    "type": "int",
+    "description": "发送上限 (MB)",
+    "hint": "超过该体积的文件不会发送，会提示你。QQ 群文件通常有上传上限，建议 20~50。",
+    "default": 30
+  },
+  "image_width": {
+    "type": "int",
+    "description": "图片宽度 (像素)",
+    "hint": "生成图片时的画布宽度，推荐 1080，可选范围 480~2160。",
+    "default": 1080
+  },
+  "image_theme": {
+    "type": "string",
+    "description": "配色主题 浅/深/渐变",
+    "hint": "light = 浅色，dark = 深色，vivid = 紫蓝渐变（视频最出效果）。",
+    "default": "light"
+  },
+  "cleanup_hours": {
+    "type": "int",
+    "description": "文件保留 (小时)",
+    "hint": "生成的临时文件保留多久后自动清理，填 0 表示永久保留、不清理。",
+    "default": 6
+  },
+  "font_path": {
+    "type": "string",
+    "description": "中文字体路径",
+    "hint": "留空则自动探测系统字体，一般不用填。只有 PDF / 图片中文显示异常时才需要指定，例如 /system/fonts/NotoSansCJK-Regular.ttc",
+    "default": ""
+  },
+  "pdf_vector": {
+    "type": "bool",
+    "description": "PDF 矢量渲染",
+    "hint": "关闭（推荐）：PDF 用图片渲染，中文 100% 正常显示。开启：文字可选中复制，但依赖系统能嵌入中文字体，手机上容易出现方框。",
+    "default": false
+  },
+  "ffmpeg_path": {
+    "type": "string",
+    "description": "ffmpeg 路径",
+    "hint": "生成 MP4 视频需要 ffmpeg。留空自动探测；没有 ffmpeg 时视频会降级为动图 GIF。",
+    "default": ""
+  },
+  "termux_bridge": {
+    "type": "string",
+    "description": "Termux 编码服务",
+    "hint": "在 Termux 里跑 termux_ffmpeg_server.py 后填 http://127.0.0.1:8765。留空会自动探测。本地没有 ffmpeg 时靠它出 MP4。",
+    "default": ""
+  },
+  "voice_enabled": {
+    "type": "bool",
+    "description": "AI 配音",
+    "hint": "给视频加上 AI 语音旁白（需要联网，走微软 TTS）。失败会自动退成无声视频。",
+    "default": true
+  },
+  "voice_name": {
+    "type": "string",
+    "description": "配音音色",
+    "hint": "female 女声 / male 男声 / girl 少女 / boy 少年 / news 新闻腔 / narrator 沉稳男 / dongbei 东北话 / shaanxi 陕西话 / cantonese 粤语 / taiwan 台湾腔",
+    "default": "female"
+  },
+  "video_fps": {
+    "type": "int",
+    "description": "视频帧率",
+    "hint": "默认 20。15 = 体积小、生成快，但快速动画会略顿；24 = 流畅，生成慢约 20%。",
+    "default": 20
+  }
+}
