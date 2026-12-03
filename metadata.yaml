@@ -16,9 +16,9 @@ desc: |
   所以中文不会变成方块；视频无 ffmpeg 时自动降级为 GIF 并如实说明。
   做不了的格式（音频、exe、旧版 .doc 等）会直接告诉你，不假装成功。
 version: 2.4.1
-author: DSHA
+author: Maik_Dhyana
 # ↓↓↓ 发布前必填：换成你自己的 GitHub 仓库地址
-repo: https://github.com/YOUR_NAME/astrbot_plugin_file_creator
+repo: https://github.com/Maik_Dhyana/astrbot_plugin_file_creator
 category: utility
 support_platforms:
   - aiocqhttp
@@ -33,11 +33,11 @@ tags:
   - 视频
   - 办公
 contributors:
-  - name: DSHA
+  - name: Maik_Dhyana
 links:
-  # ↓↓↓ 发布前必填：把 YOUR_NAME 换成你的 GitHub 用户名
-  issues: https://github.com/YOUR_NAME/astrbot_plugin_file_creator/issues
-  documentation: https://github.com/YOUR_NAME/astrbot_plugin_file_creator#readme
-  # ↓↓↓ 可选但强烈建议：填了会在插件详情页显示「赞助」按钮，是唯一直接收钱的口子
-  funding:
-    afdian: https://afdian.com/a/YOUR_AFDIAN_ID
+  # 项目链接
+  issues: https://github.com/Maik_Dhyana/astrbot_plugin_file_creator/issues
+  documentation: https://github.com/Maik_Dhyana/astrbot_plugin_file_creator#readme
+  # ↓↓↓ 注册好爱发电后取消注释并填 ID（详情页会出现「赞助」按钮，这是唯一直接收钱的口子）
+  # funding:
+  #   afdian: https://afdian.com/a/你的爱发电ID
