@@ -324,6 +324,14 @@ astrbot_plugin_file_creator/
 └── tests/               # 生成器与插件集成测试
 ```
 
+## 关于作者
+
+- GitHub：<https://github.com/MaikDhyana>
+- B 站：<https://space.bilibili.com/3546811396524862>
+- 爱发电（打赏 / 定制）：<https://afdian.com/a/MaikDhyana>
+
+插件有问题、想要新格式、想让插件对接你自己的系统，都可以来找我。
+
 ## 许可
 
 MIT
