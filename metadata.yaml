@@ -15,7 +15,10 @@ desc: |
   工程特点：OOXML 手写零依赖、PDF 四级降级链、内置 GBK 全字集字体（约 2.8 万字符）
   所以中文不会变成方块；视频无 ffmpeg 时自动降级为 GIF 并如实说明。
   做不了的格式（音频、exe、旧版 .doc 等）会直接告诉你，不假装成功。
-version: 2.4.3
+
+  生成失败、格式不对、想要新样式，直接加 QQ：2945258579（备注填「AstrBot」），
+  把报错和想要的效果说清楚就行。也可以在 GitHub 提 issue。
+version: 2.4.4
 author: MaikDhyana
 # ↓↓↓ 发布前必填：换成你自己的 GitHub 仓库地址
 repo: https://github.com/MaikDhyana/astrbot_plugin_file_creator
